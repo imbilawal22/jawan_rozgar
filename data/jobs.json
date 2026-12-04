@@ -1,48 +1,48 @@
 [
   {
-    "id": "pk-fpsc-cons-2026-12",
-    "title": "Consultant (BPS-19)",
-    "organization": "Federal Public Service Commission (FPSC)",
-    "city": "Islamabad",
-    "sector": "Government",
-    "category": "Government",
-    "scale": "BPS-19",
-    "education": "Master's Degree in Public Administration or Social Sciences",
-    "experience": "12 years of relevant experience",
-    "deadline": "2026-12-21",
-    "verified": true,
-    "source": "FPSC Official Website",
-    "apply_url": "https://online.fpsc.gov.pk",
-    "description": "The consultant will provide strategic policy advice to the commission regarding administrative reforms and recruitment processes. The position is based at the FPSC Headquarters in Islamabad.",
-    "requirements": [
-      "Must be a Pakistani citizen",
-      "Age limit 35-45 years",
-      "Minimum 2nd Division Master's degree from an HEC recognized university"
-    ]
-  },
-  {
-    "id": "pk-sbp-og-2026-05",
+    "id": "pk-sbp-ogd-2026-12",
     "title": "Officer Grade-1 (OG-1)",
     "organization": "State Bank of Pakistan (SBP)",
     "city": "Across Pakistan",
     "sector": "Banking & Finance",
     "category": "Banking & Finance",
-    "scale": "Market Competitive",
-    "education": "Master's Degree in Economics, Finance, or Business Administration",
+    "scale": "OG-1",
+    "education": "Master's Degree or 4-year Bachelor's Degree",
     "experience": "Fresh Graduates Eligible",
-    "deadline": "2026-12-15",
+    "deadline": "2026-12-21",
     "verified": true,
-    "source": "SBP Career Portal",
-    "apply_url": "https://www.sbp.org.pk/careers/index.asp",
-    "description": "SBP is seeking dynamic individuals for the OG-1 position to work in various departments including Banking Supervision and Monetary Policy. Selected candidates will be posted at SBP offices nationwide.",
+    "source": "SBP Official Careers Portal",
+    "apply_url": "https://www.sbp.org.pk/careers/OG1.asp",
+    "description": "The State Bank of Pakistan is seeking dynamic individuals for the Officer Grade-1 position to work in various departments across the country. Selected candidates will undergo rigorous training in central banking operations and financial policy.",
     "requirements": [
-      "Minimum 16 years of education with 3.0 CGPA",
-      "Maximum age 28 years as of closing date",
-      "Proficiency in MS Office and analytical tools"
+      "Maximum age 28 years as of the deadline",
+      "Minimum 16 years of education from HEC recognized institution",
+      "Must possess a minimum 60% marks or 2.5/4.0 CGPA"
     ]
   },
   {
-    "id": "pk-ppsc-lect-2026-08",
+    "id": "pk-fpsc-c-2026-12",
+    "title": "Assistant Director (BPS-17)",
+    "organization": "Federal Public Service Commission (FPSC)",
+    "city": "Islamabad",
+    "sector": "Government",
+    "category": "Government",
+    "scale": "BPS-17",
+    "education": "Bachelor's Degree (2nd Division)",
+    "experience": "2 Years relevant experience",
+    "deadline": "2026-12-15",
+    "verified": true,
+    "source": "FPSC Consolidated Advertisement No. 12/2026",
+    "apply_url": "https://online.fpsc.gov.pk/",
+    "description": "FPSC invites applications for the post of Assistant Director in the Federal Secretariat. The role involves administrative oversight, policy implementation, and inter-departmental coordination.",
+    "requirements": [
+      "Age limit 22-30 years plus 5 years general relaxation",
+      "Must be a citizen of Pakistan",
+      "Qualifying the written screening test conducted by FPSC"
+    ]
+  },
+  {
+    "id": "pk-ppsc-lecturer-2026",
     "title": "Lecturer (BPS-17)",
     "organization": "Punjab Public Service Commission (PPSC)",
     "city": "Lahore",
@@ -51,40 +51,40 @@
     "scale": "BPS-17",
     "education": "Master's Degree in relevant subject",
     "experience": "Fresh Graduates Eligible",
-    "deadline": "2026-12-18",
+    "deadline": "2026-12-28",
     "verified": true,
-    "source": "PPSC Official Gazette",
-    "apply_url": "https://www.ppsc.gop.pk",
-    "description": "PPSC invites applications for Lecturer positions in various disciplines for government colleges across Punjab. Candidates will be responsible for academic instruction and departmental administration.",
+    "source": "PPSC Official Website",
+    "apply_url": "https://www.ppsc.gop.pk/",
+    "description": "PPSC is hiring Lecturers for various disciplines in Higher Education Department, Punjab. Candidates will be responsible for academic instruction and research activities at the college level.",
     "requirements": [
-      "Minimum 2nd Division Master's degree",
-      "Age limit 21-28 years plus 5 years general age relaxation",
-      "Domicile of Punjab province required"
+      "Minimum 2nd Division in Master's degree",
+      "Age limit 21-28 years for male, 21-33 years for female",
+      "Domicile of Punjab province is mandatory"
     ]
   },
   {
-    "id": "pk-systems-se-2026-11",
-    "title": "Senior Software Engineer",
+    "id": "pk-systems-ltd-se-2026",
+    "title": "Software Engineer (Java/Spring Boot)",
     "organization": "Systems Limited",
     "city": "Lahore",
     "sector": "IT & Tech",
     "category": "IT & Tech",
     "scale": "Market Competitive",
-    "education": "BS Computer Science or Software Engineering",
-    "experience": "4-6 years",
+    "education": "BS Computer Science / Software Engineering",
+    "experience": "2-4 Years",
     "deadline": "2026-12-30",
     "verified": true,
     "source": "Systems Ltd Career Portal",
     "apply_url": "https://systemsltd.com/careers",
-    "description": "Systems Limited is hiring a Senior Software Engineer to lead development teams in building scalable enterprise solutions. The role involves full-stack development and architectural design.",
+    "description": "Systems Limited is looking for experienced Software Engineers to join their enterprise solutions team. You will be responsible for developing scalable backend services for global clients.",
     "requirements": [
-      "Expertise in Java, Spring Boot, and React",
-      "Strong understanding of cloud infrastructure (AWS/Azure)",
-      "Excellent problem-solving and communication skills"
+      "Proficiency in Java, Spring Boot, and Microservices",
+      "Experience with SQL and NoSQL databases",
+      "Strong problem-solving and analytical skills"
     ]
   },
   {
-    "id": "pk-meezan-mto-2026-04",
+    "id": "pk-meezan-mt-2026",
     "title": "Management Trainee Officer (MTO)",
     "organization": "Meezan Bank Limited",
     "city": "Karachi",
@@ -93,36 +93,36 @@
     "scale": "Market Competitive",
     "education": "MBA / BBA / BS Finance",
     "experience": "Fresh Graduates Eligible",
-    "deadline": "2026-12-25",
+    "deadline": "2026-12-20",
     "verified": true,
-    "source": "Meezan Bank Careers",
+    "source": "Meezan Bank Careers Page",
     "apply_url": "https://www.meezanbank.com/careers/",
-    "description": "Meezan Bank is looking for high-potential graduates for their MTO program. Successful candidates will undergo intensive training in Islamic Banking operations and management.",
+    "description": "Meezan Bank is seeking high-potential graduates for their MTO program. This program offers a fast-track career path in Islamic Banking operations and retail management.",
     "requirements": [
-      "Minimum 16 years of education from HEC recognized institution",
       "Maximum age 26 years",
-      "Strong interest in Islamic Banking principles"
+      "Minimum 3.0 CGPA or 75% marks",
+      "Excellent communication and interpersonal skills"
     ]
   },
   {
-    "id": "pk-ogdcl-eng-2026-09",
-    "title": "Assistant Manager (Engineering)",
-    "organization": "Oil & Gas Development Company Limited (OGDCL)",
+    "id": "pk-nitb-dev-2026",
+    "title": "Full Stack Developer",
+    "organization": "National Information Technology Board (NITB)",
     "city": "Islamabad",
-    "sector": "Engineering",
-    "category": "Engineering",
-    "scale": "BPS-17",
-    "education": "BE/BSc Engineering (Petroleum/Mechanical)",
-    "experience": "2 years",
-    "deadline": "2026-12-20",
+    "sector": "IT & Tech",
+    "category": "IT & Tech",
+    "scale": "Contractual (Market Competitive)",
+    "education": "BS/MS Computer Science",
+    "experience": "3+ Years",
+    "deadline": "2026-12-18",
     "verified": true,
-    "source": "OGDCL Official Website",
-    "apply_url": "https://ogdcl.com/career",
-    "description": "OGDCL requires Assistant Managers for field operations and technical support. The role involves monitoring drilling operations and ensuring compliance with safety standards.",
+    "source": "NITB Official Portal",
+    "apply_url": "https://nitb.gov.pk/jobs",
+    "description": "NITB is hiring a Full Stack Developer to work on national-level e-governance projects. The role involves building secure web applications and API integrations.",
     "requirements": [
-      "PEC Registration is mandatory",
-      "Minimum 60% marks in Engineering degree",
-      "Maximum age 30 years"
+      "Expertise in React.js, Node.js, and PostgreSQL",
+      "Experience with cloud infrastructure (AWS/Azure)",
+      "Must be a Pakistani national"
     ]
   }
 ]
