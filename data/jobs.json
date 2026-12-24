@@ -1,128 +1,128 @@
 [
   {
-    "id": "pk-sbp-ogd-2026-12",
-    "title": "Officer Grade-1 (OG-1)",
-    "organization": "State Bank of Pakistan (SBP)",
-    "city": "Across Pakistan",
-    "sector": "Banking & Finance",
-    "category": "Banking & Finance",
-    "scale": "OG-1",
-    "education": "Master's or Bachelor's degree (16 years) in Business, Economics, Finance, or IT",
-    "experience": "Fresh Graduates Eligible",
-    "deadline": "2027-01-15",
-    "verified": true,
-    "source": "SBP Official Career Portal",
-    "apply_url": "https://www.sbp.org.pk/careers/index.asp",
-    "description": "The State Bank of Pakistan is seeking young, energetic professionals for the OG-1 position. Selected candidates will be placed in various departments across the country.",
-    "requirements": [
-      "Maximum age 28 years as of the closing date",
-      "Minimum 60% marks or 2.5/4.0 CGPA in the final degree",
-      "Must be a Pakistani citizen"
-    ]
-  },
-  {
-    "id": "pk-fpsc-c-2026-12",
-    "title": "Assistant Director (BPS-17)",
+    "id": "pk-fpsc-cons-2026-12",
+    "title": "Assistant Director (Legal)",
     "organization": "Federal Public Service Commission (FPSC)",
-    "city": "Islamabad",
+    "city": "Across Pakistan",
     "sector": "Government",
     "category": "Government",
     "scale": "BPS-17",
-    "education": "Second Class or Grade C Master's Degree",
+    "education": "LLB or equivalent",
     "experience": "2 years professional experience",
-    "deadline": "2027-01-05",
+    "deadline": "2027-01-15",
     "verified": true,
     "source": "FPSC Consolidated Advertisement No. 12/2026",
-    "apply_url": "https://online.fpsc.gov.pk/",
-    "description": "FPSC invites applications for the position of Assistant Director in the Federal Secretariat. Candidates will be responsible for administrative policy implementation.",
+    "apply_url": "https://online.fpsc.gov.pk",
+    "description": "Responsible for providing legal counsel, drafting legal documents, and representing the department in litigation matters. Posting is across various federal ministries.",
     "requirements": [
-      "Age limit 22-30 years plus 5 years general relaxation",
-      "Must possess a valid CNIC and be a Pakistani national",
-      "Qualifying the written screening test is mandatory"
+      "Age limit: 22-30 years plus 5 years general relaxation",
+      "Must be a citizen of Pakistan",
+      "Registration with Pakistan Bar Council required"
     ]
   },
   {
-    "id": "pk-systems-ltd-se-2026",
+    "id": "pk-sbp-ogd-2026-04",
+    "title": "OGD-2 (Officer Grade)",
+    "organization": "State Bank of Pakistan (SBP)",
+    "city": "Karachi",
+    "sector": "Banking & Finance",
+    "category": "Banking & Finance",
+    "scale": "Market Competitive",
+    "education": "Master's Degree in Economics/Finance/Business",
+    "experience": "Fresh Graduates Eligible",
+    "deadline": "2027-01-10",
+    "verified": true,
+    "source": "SBP Official Career Portal",
+    "apply_url": "https://www.sbp.org.pk/careers/index.asp",
+    "description": "Selected candidates will undergo intensive training in central banking operations, monetary policy, and financial regulation. Based at SBP Head Office, Karachi.",
+    "requirements": [
+      "Minimum 16 years of education from HEC recognized institution",
+      "Maximum age 28 years as of closing date",
+      "Minimum 3.0 CGPA or 70% marks"
+    ]
+  },
+  {
+    "id": "pk-ppsc-lect-2026-15",
+    "title": "Lecturer (Computer Science)",
+    "organization": "Punjab Public Service Commission (PPSC)",
+    "city": "Lahore",
+    "sector": "Government",
+    "category": "Government",
+    "scale": "BPS-17",
+    "education": "MS/M.Phil in Computer Science",
+    "experience": "Fresh Graduates Eligible",
+    "deadline": "2027-01-05",
+    "verified": true,
+    "source": "PPSC Advertisement No. 15/2026",
+    "apply_url": "https://www.ppsc.gop.pk",
+    "description": "Teaching Computer Science subjects at the college level under the Higher Education Department, Punjab. Posting in various government colleges across Punjab.",
+    "requirements": [
+      "Age limit: 21-28 years plus 5 years general relaxation",
+      "Domicile: Punjab Province",
+      "Must have no 3rd division in academic career"
+    ]
+  },
+  {
+    "id": "pk-systems-se-2026-09",
     "title": "Software Engineer (Java/Spring Boot)",
     "organization": "Systems Limited",
     "city": "Lahore",
     "sector": "IT & Tech",
     "category": "IT & Tech",
     "scale": "Market Competitive",
-    "education": "BS Computer Science or Software Engineering",
+    "education": "BS Computer Science / Software Engineering",
     "experience": "2-4 years",
     "deadline": "2027-01-20",
     "verified": true,
-    "source": "Systems Limited Career Portal",
+    "source": "Systems Ltd Career Portal",
     "apply_url": "https://systemsltd.com/careers",
-    "description": "Systems Limited is hiring experienced Software Engineers to work on enterprise-level global projects. The role involves backend development and system architecture.",
+    "description": "Developing and maintaining scalable enterprise-level applications for global clients. Role involves backend development and cloud integration.",
     "requirements": [
-      "Proficiency in Java, Spring Boot, and Microservices",
-      "Strong understanding of SQL and NoSQL databases",
-      "Ability to work in an Agile/Scrum environment"
+      "Strong proficiency in Java and Spring Boot framework",
+      "Experience with RESTful APIs and Microservices",
+      "Excellent problem-solving and analytical skills"
     ]
   },
   {
-    "id": "pk-ppsc-lecturer-2026",
-    "title": "Lecturer (BPS-17)",
-    "organization": "Punjab Public Service Commission (PPSC)",
-    "city": "Lahore",
-    "sector": "Government",
-    "category": "Government",
-    "scale": "BPS-17",
-    "education": "Master's Degree in relevant subject",
-    "experience": "Fresh Graduates Eligible",
-    "deadline": "2027-01-10",
-    "verified": true,
-    "source": "PPSC Official Website",
-    "apply_url": "https://www.ppsc.gop.pk/",
-    "description": "PPSC is recruiting Lecturers for various disciplines in Higher Education Department, Punjab. Candidates will be posted in government colleges across the province.",
-    "requirements": [
-      "Minimum 2nd Division in Master's degree",
-      "Age limit 21-28 years for male, 21-33 years for female",
-      "Domicile of Punjab province is mandatory"
-    ]
-  },
-  {
-    "id": "pk-meezan-mt-2026",
+    "id": "pk-meezan-mt-2026-02",
     "title": "Management Trainee Officer (MTO)",
     "organization": "Meezan Bank Limited",
-    "city": "Karachi",
+    "city": "Across Pakistan",
     "sector": "Banking & Finance",
     "category": "Banking & Finance",
     "scale": "Market Competitive",
-    "education": "BBA/MBA/BS Finance/Accounting",
-    "experience": "Fresh Graduates Eligible",
-    "deadline": "2027-01-30",
-    "verified": true,
-    "source": "Meezan Bank Career Portal",
-    "apply_url": "https://www.meezanbank.com/careers/",
-    "description": "Meezan Bank is looking for high-potential graduates for their MTO program. This is a fast-track career path into Islamic Banking operations.",
-    "requirements": [
-      "Maximum age 26 years",
-      "Minimum 3.0 CGPA or 70% marks",
-      "Excellent communication and analytical skills"
-    ]
-  },
-  {
-    "id": "pk-engro-eng-2026",
-    "title": "Graduate Engineer Trainee",
-    "organization": "Engro Corporation",
-    "city": "Daharki",
-    "sector": "Engineering",
-    "category": "Engineering",
-    "scale": "Market Competitive",
-    "education": "BE Chemical/Mechanical/Electrical",
+    "education": "BBA/MBA/BS Accounting & Finance",
     "experience": "Fresh Graduates Eligible",
     "deadline": "2027-01-12",
     "verified": true,
-    "source": "Engro Careers Portal",
-    "apply_url": "https://www.engro.com/careers/",
-    "description": "Engro is offering a one-year training program for fresh engineering graduates at their plant sites. Successful trainees may be absorbed into permanent roles.",
+    "source": "Meezan Bank Official Website",
+    "apply_url": "https://www.meezanbank.com/careers/",
+    "description": "A fast-track career program designed to groom future leaders in Islamic Banking. Rotational assignments across various departments.",
     "requirements": [
-      "PEC registration is mandatory",
-      "Graduated in 2025 or 2026",
-      "Willingness to work in industrial plant environments"
+      "Maximum age 26 years",
+      "Minimum 3.0 CGPA or 75% marks",
+      "Strong communication and interpersonal skills"
+    ]
+  },
+  {
+    "id": "pk-nitb-dev-2026-05",
+    "title": "Full Stack Developer",
+    "organization": "National Information Technology Board (NITB)",
+    "city": "Islamabad",
+    "sector": "IT & Tech",
+    "category": "IT & Tech",
+    "scale": "Market Competitive (Contract)",
+    "education": "BS/MS Computer Science",
+    "experience": "3+ years",
+    "deadline": "2027-01-08",
+    "verified": true,
+    "source": "NITB Official Website",
+    "apply_url": "https://nitb.gov.pk/jobs",
+    "description": "Working on national-level e-governance projects and digital transformation initiatives. Based at NITB Headquarters, Islamabad.",
+    "requirements": [
+      "Proficiency in React.js, Node.js, and PostgreSQL",
+      "Experience with Docker and Kubernetes",
+      "Must be a Pakistani national"
     ]
   }
 ]
